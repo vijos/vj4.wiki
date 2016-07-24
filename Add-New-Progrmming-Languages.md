@@ -1,4 +1,4 @@
-If you would like to add a new language:
+If you would like to add a new programming language:
 
 1. `vj4/constant/language.js`
 
