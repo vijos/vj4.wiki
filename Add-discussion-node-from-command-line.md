@@ -9,8 +9,8 @@ pm vj4.model.adaptor.discussion add_node $DOMAIN 探索 分享 share
 pm vj4.model.adaptor.discussion add_node $DOMAIN 探索 题解 solution
 pm vj4.model.adaptor.discussion add_category $DOMAIN Vijos
 pm vj4.model.adaptor.discussion add_node $DOMAIN Vijos Vijos vijos
-pm vj4.model.adaptor.discussion add_node $DOMAIN Vijos 团队 team
-pm vj4.model.adaptor.discussion add_node $DOMAIN Vijos 月赛 contest
+pm vj4.model.adaptor.discussion add_node $DOMAIN Vijos 团队
+pm vj4.model.adaptor.discussion add_node $DOMAIN Vijos 月赛
 pm vj4.model.adaptor.discussion add_node $DOMAIN Vijos 建议 advice
 pm vj4.model.adaptor.discussion add_category $DOMAIN 数据结构
 pm vj4.model.adaptor.discussion add_node $DOMAIN 数据结构 散列表
