@@ -17,4 +17,8 @@
    svgicon-fontello icomoon.svg
    ```
 
+   > Usually icomoon gives us 16\*16 icons. This step scales (1000\*1000) and normalizes them to ensure that icons can be processed by our build scripts.
+
 5. Copy & paste `.svg` file to `vj4/ui/misc/icons` that extracted from the above utility.
+
+6. Run `npm run generate`
